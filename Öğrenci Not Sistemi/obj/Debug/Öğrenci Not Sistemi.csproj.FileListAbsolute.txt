@@ -1,0 +1,17 @@
+C:\Users\oltul\OneDrive\Masaüstü\C# Çalışmalar\Öğrenci Not Sistemi\Öğrenci Not Sistemi\bin\Debug\Öğrenci Not Sistemi.exe.config
+C:\Users\oltul\OneDrive\Masaüstü\C# Çalışmalar\Öğrenci Not Sistemi\Öğrenci Not Sistemi\bin\Debug\Öğrenci Not Sistemi.exe
+C:\Users\oltul\OneDrive\Masaüstü\C# Çalışmalar\Öğrenci Not Sistemi\Öğrenci Not Sistemi\bin\Debug\Öğrenci Not Sistemi.pdb
+C:\Users\oltul\OneDrive\Masaüstü\C# Çalışmalar\Öğrenci Not Sistemi\Öğrenci Not Sistemi\obj\Debug\Öğrenci Not Sistemi.csproj.AssemblyReference.cache
+C:\Users\oltul\OneDrive\Masaüstü\C# Çalışmalar\Öğrenci Not Sistemi\Öğrenci Not Sistemi\obj\Debug\Öğrenci_Not_Sistemi.Properties.Resources.resources
+C:\Users\oltul\OneDrive\Masaüstü\C# Çalışmalar\Öğrenci Not Sistemi\Öğrenci Not Sistemi\obj\Debug\Öğrenci Not Sistemi.csproj.GenerateResource.cache
+C:\Users\oltul\OneDrive\Masaüstü\C# Çalışmalar\Öğrenci Not Sistemi\Öğrenci Not Sistemi\obj\Debug\Öğrenci Not Sistemi.csproj.CoreCompileInputs.cache
+C:\Users\oltul\OneDrive\Masaüstü\C# Çalışmalar\Öğrenci Not Sistemi\Öğrenci Not Sistemi\obj\Debug\Öğrenci Not Sistemi.exe
+C:\Users\oltul\OneDrive\Masaüstü\C# Çalışmalar\Öğrenci Not Sistemi\Öğrenci Not Sistemi\obj\Debug\Öğrenci Not Sistemi.pdb
+C:\Users\oltul\OneDrive\Masaüstü\C# Çalışmalar\Öğrenci Not Sistemi\Öğrenci Not Sistemi\obj\Debug\Öğrenci_Not_Sistemi.FrmGiriş.resources
+C:\Users\oltul\OneDrive\Masaüstü\C# Çalışmalar\Öğrenci Not Sistemi\Öğrenci Not Sistemi\obj\Debug\Öğrenci_Not_Sistemi.OgretmenEkle.resources
+C:\Users\oltul\OneDrive\Masaüstü\C# Çalışmalar\Öğrenci Not Sistemi\Öğrenci Not Sistemi\obj\Debug\Öğrenci_Not_Sistemi.FrmYonetimSecim.resources
+C:\Users\oltul\OneDrive\Masaüstü\C# Çalışmalar\Öğrenci Not Sistemi\Öğrenci Not Sistemi\obj\Debug\Öğrenci_Not_Sistemi.FrmDuyuruEkle.resources
+C:\Users\oltul\OneDrive\Masaüstü\C# Çalışmalar\Öğrenci Not Sistemi\Öğrenci Not Sistemi\obj\Debug\Öğrenci_Not_Sistemi.FrmDuyuruListesi.resources
+C:\Users\oltul\OneDrive\Masaüstü\C# Çalışmalar\Öğrenci Not Sistemi\Öğrenci Not Sistemi\obj\Debug\Öğrenci_Not_Sistemi.FrmOgrenciIslemleri.resources
+C:\Users\oltul\OneDrive\Masaüstü\C# Çalışmalar\Öğrenci Not Sistemi\Öğrenci Not Sistemi\obj\Debug\Öğrenci_Not_Sistemi.FrmMudurDashboard.resources
+C:\Users\oltul\OneDrive\Masaüstü\C# Çalışmalar\Öğrenci Not Sistemi\Öğrenci Not Sistemi\obj\Debug\Öğrenci_Not_Sistemi.FrmOgretmenEkrani.resources
